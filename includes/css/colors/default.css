@@ -1,26 +1,21 @@
 #ps-logo {
-    fill: #2f7dff !important;
+    fill: #287BFF !important;
 }
 
-body {
-    background-color: #050b18;
-    background-image: linear-gradient(160deg, #02040a 0%, #050b18 55%, #08142e 100%);
-}
 
 #initial-screen.compact{
-    background-color: #050b18 !important;
+    background-color: #101827 !important;
 }
 
 input[type="radio"]:checked {
     border: none;
-    background: #2f7dff;
+    background: #287BFF;
 }
 
 .fwSelected {
     border-radius: 5px;
-    background-color: #0b1f4d;
-    color: #f8fafc;
-    box-shadow: 0 0 8px rgba(47, 125, 255, 0.3);
+    background-color: #263A59;
+    color: #FFFFFF;
 }
 
 ::-webkit-scrollbar-track {
@@ -29,135 +24,133 @@ input[type="radio"]:checked {
 
 /* Thumb of the scrollbar */
 ::-webkit-scrollbar-thumb {
-    background: #2f7dff;
+    background: #287BFF;
     border-radius: 10px;
 }
 
 /* Payloads categories colors */
 .category-tools {
-    background-color: rgba(47, 125, 255, 0.18);
+    background-color: rgba(40, 123, 255, 0.2);
     /* 20% electric blue */
-    color: #8ab8ff;
-    /* light electric blue */
+    color: #FFFFFF;
+    /* white */
     border: none !important;
 }
 
 .category-advanced {
-    background-color: rgba(168, 85, 247, 0.2);
+    background-color: rgba(139, 92, 246, 0.2);
     /* 20% neon violet */
-    color: #c896ff;
-    /* light neon violet */
+    color: #B8C2D1;
+    /* light gray */
 }
 
 .category-linux {
-    background-color: rgba(109, 40, 217, 0.28);
-    /* 28% deep violet */
-    color: #b79cff;
-    /* light violet */
+    background-color: rgba(139, 92, 246, 0.12);
+    /* 12% neon violet */
+    color: #B8C2D1;
+    /* light gray */
     border: none !important;
 }
 
 .category-homebrew {
-    background-color: rgba(168, 85, 247, 0.14) !important;
-    color: #b8a4ff !important;
+    background-color: #152238 !important;
+    color: #FFFFFF !important;
     border: none !important;
 }
 
 /* Background Colors */
 .bg-gray-900 {
-    background-color: #050b18;
+    background-color: #080B12;
 }
 
 .bg-gray-800 {
-    background-color: #081226;
+    background-color: #152238;
 }
 
 .bg-gray-700 {
-    background-color: #0d1e3d;
+    background-color: #101827;
 }
 
 .bg-gray-700\/60 {
-    background-color: rgba(13, 30, 61, 0.6);
+    background-color: rgba(16, 24, 39, 0.78);
 }
 
 /* 60% opacity */
 .bg-black\/50 {
-    background-color: rgba(2, 4, 10, 0.72);
+    background-color: rgba(8, 11, 18, 0.78);
 }
 
 /* 50% opacity */
 .bg-white\/5 {
-    background-color: rgba(47, 125, 255, 0.06);
+    background-color: rgba(40, 123, 255, 0.08);
 }
 
 /* 5% opacity */
 .bg-white\/10 {
-    background-color: rgba(47, 125, 255, 0.12);
+    background-color: rgba(40, 123, 255, 0.14);
 }
 
 /* 10% opacity */
 .bg-yellow-600 {
-    background-color: #3b1470;
+    background-color: #152238;
 }
 
 .bg-yellow-700 {
-    background-color: #4c1d95;
+    background-color: #263A59;
 }
 /* 20% opacity */
 .bg-blue-600 {
-    background-color: #0b1f4d;
-    box-shadow: inset 0 0 0 1px #2f7dff, 0 0 10px rgba(47, 125, 255, 0.22);
+    background-color: #152238;
 }
 
 .bg-red-600 {
-    background-color: #4c1d95;
-    box-shadow: inset 0 0 0 1px #a855f7, 0 0 10px rgba(168, 85, 247, 0.2);
+    background-color: #101827;
 }
 
 .bg-red-700 {
-    background-color: #6d28d9;
+    background-color: #263A59;
 }
 
 .bg-gray-50 {
-    background-color: #0a1730;
+    background-color: #101827;
 }
 
 /* Text Colors */
 .text-white {
-    color: #f8fafc;
+    color: #FFFFFF;
 }
 
 .text-white\/70 {
-    color: rgba(226, 232, 240, 0.72);
+    color: #B8C2D1;
 }
 
 /* 70% opacity */
 .text-white\/80 {
-    color: rgba(226, 232, 240, 0.82);
+    color: #B8C2D1;
 }
 
 /* 80% opacity */
 .text-white\/90 {
-    color: rgba(241, 245, 249, 0.92);
+    color: #FFFFFF;
 }
 
 /* 90% opacity */
 .text-yellow-200 {
-    color: #c896ff;
+    color: #B8C2D1;
 }
 
 .text-yellow-200\/80 {
-    color: rgba(200, 150, 255, 0.8);
+    color: #B8C2D1;
 }
 
 /* 80% opacity */
 .text-gray-600 {
-    color: #94a3b8;
+    color: #B8C2D1;
 }
 
 /* For hover states */
 .text-blue-500 {
-    color: #5b9dff;
+    color: #287BFF;
 }
 
 
@@ -180,15 +173,15 @@ input[type="radio"]:checked {
 }
 
 .border-white\/20 {
-    border-color: rgba(148, 163, 184, 0.22);
+    border-color: rgba(184, 194, 209, 0.25);
 }
 
 .border-blue-500 {
-    border-color: #2f7dff;
+    border-color: #287BFF;
 }
 
 .border-yellow-500\/50 {
-    border-color: rgba(168, 85, 247, 0.5);
+    border-color: rgba(139, 92, 246, 0.55);
 }
 
 .border-transparent {
@@ -196,42 +189,41 @@ input[type="radio"]:checked {
 }
 
 .border-gray-200 {
-    border-color: #1c3566;
+    border-color: #263A59;
 }
 
 .border-gray-700 {
-    border-color: #12264a;
+    border-color: #263A59;
 }
 
 
 /* Hover States */
 .hover\:bg-gray-700:hover {
-    background-color: #12264a;
+    background-color: #263A59;
 }
 
 .hover\:text-white:hover {
-    color: #ffffff;
+    color: #FFFFFF;
 }
 
 .hover\:bg-white\/10:hover {
-    background-color: rgba(47, 125, 255, 0.15);
+    background-color: rgba(40, 123, 255, 0.2);
 }
 
 .hover\:bg-blue-700:hover {
-    background-color: #12306b;
-    box-shadow: inset 0 0 0 1px #4d94ff, 0 0 14px rgba(47, 125, 255, 0.35);
+    background-color: #263A59;
 }
 
 .hover\:text-gray-600:hover {
-    color: #cbd5e1;
+    color: #FFFFFF;
 }
 
 .hover\:border-gray-300:hover {
-    border-color: #2f7dff;
+    border-color: #287BFF;
 }
 
 .hover\:bg-blue-500\/40:hover {
-    background-color: rgba(47, 125, 255, 0.35);
+    background-color: rgba(40, 123, 255, 0.28);
 }
 
 /* 40% opacity */
@@ -239,45 +231,45 @@ input[type="radio"]:checked {
 
 /* Focus States */
 .focus-within\:border-blue-500:focus-within {
-    border-color: #2f7dff;
+    border-color: #287BFF;
 }
 
 .focus\:ring-2:focus {
-    box-shadow: 0 0 0 2px #a855f7;
+    box-shadow: 0 0 0 2px #287BFF;
 }
 
 /* Ring effect */
 .focus\:ring-blue-400:focus {
-    box-shadow: 0 0 0 2px #a855f7;
+    box-shadow: 0 0 0 2px #287BFF;
 }
 
 /* Accent Color for Radio/Checkbox */
 .accent-blue-500 {
-    accent-color: #2f7dff;
+    accent-color: #287BFF;
 }
 .tabs ul {
-    border-color: #12264a;
+    border-color: #263A59;
 }
 
 .tabs button {
     border-color: transparent;
     /* Default for inactive tabs */
-    color: rgba(226, 232, 240, 0.78);
+    color: #B8C2D1;
     /* Default text color for inactive tabs */
 }
 
 .tabs button[aria-selected="true"] {
-    border-color: #a855f7;
-    color: #c896ff;
-    border-bottom: 1px solid #a855f7;
+    border-color: #287BFF;
+    color: #FFFFFF;
+    border-bottom: 1px solid #287BFF;
 }
 
 .tabs button:not([aria-selected="true"]):hover {
-    color: #cbd5e1;
-    border-color: #2f7dff;
+    color: #FFFFFF;
+    border-color: #287BFF;
     /* Approximation for gray-300 */
 }
 
 #default-tab-content p[style*="color: orange"] {
-    color: #c896ff !important;
+    color: #B8C2D1 !important;
 }

@@ -28,8 +28,8 @@ label {
 }
 
 #ps-logo {
-    /* This overrides the fill="#f72585" in your HTML */
-    fill: #2f7dff !important;
+    /* This overrides the fill="#287BFF" in your HTML */
+    fill: #287BFF !important;
 }
 
 /* Custom radio button styling for better compatibility */
@@ -38,15 +38,15 @@ input[type="radio"] {
     -webkit-appearance: none;
     width: 18px;
     height: 18px;
-    border: 2px solid #35507f;
+    border: 2px solid #B8C2D1;
     border-radius: 50%;
-    background: #0a162c;
+    background: #101827;
     cursor: pointer;
 }
 
 input[type="radio"]:checked {
     border: none;
-    background: #2f7dff;
+    background: #287BFF;
 }
 
 
@@ -57,10 +57,9 @@ input[type="radio"]:checked {
 
 .fwSelected {
     border-radius: 5px;
-    /* border-bottom: 2px solid #2f7dff; */
-    background-color: #0b1f4d;
-    color: #f8fafc;
-    box-shadow: 0 0 8px rgba(47, 125, 255, 0.3);
+    /* border-bottom: 2px solid #287BFF; */
+    background-color: #263A59;
+    color: #FFFFFF;
 }
 
 #exploitContainer {
@@ -88,39 +87,39 @@ input[type="radio"]:checked {
 
 /* Thumb of the scrollbar */
 ::-webkit-scrollbar-thumb {
-    background: #2f7dff;
+    background: #287BFF;
     border-radius: 10px;
 }
 
 /* Payloads categories colors */
 .category-tools {
-    background-color: rgba(47, 125, 255, 0.18);
-    /* 18% electric blue */
-    color: #8ab8ff;
-    /* light electric blue */
+    background-color: rgba(40, 123, 255, 0.2);
+    /* 20% electric blue */
+    color: #FFFFFF;
+    /* white */
     border: none !important;
 }
 
 .category-advanced {
-    background-color: rgba(168, 85, 247, 0.2);
+    background-color: rgba(139, 92, 246, 0.2);
     /* 20% neon violet */
-    color: #c896ff;
-    /* light neon violet */
+    color: #B8C2D1;
+    /* light gray */
 }
 
 .category-linux {
-    background-color: rgba(109, 40, 217, 0.28);
-    /* 28% deep violet */
-    color: #b79cff;
-    /* light violet */
+    background-color: rgba(139, 92, 246, 0.12);
+    /* 12% neon violet */
+    color: #B8C2D1;
+    /* light gray */
     border: none !important;
 }
 
 .category-homebrew {
-    background-color: rgba(168, 85, 247, 0.14);
-    /* 14% neon violet */
-    color: #b8a4ff;
-    /* soft violet */
+    background-color: #152238;
+    /* dark blue surface */
+    color: #FFFFFF;
+    /* white */
     border: none !important;
 }
 
@@ -145,62 +144,60 @@ html {
 
 /* Background Colors */
 .bg-gray-900 {
-    background-color: #050b18;
+    background-color: #080B12;
 }
 
 .bg-gray-800 {
-    background-color: #081226;
+    background-color: #152238;
 }
 
 .bg-gray-700 {
-    background-color: #0d1e3d;
+    background-color: #101827;
 }
 
 .bg-gray-700\/60 {
-    background-color: rgba(13, 30, 61, 0.6);
+    background-color: rgba(16, 24, 39, 0.78);
 }
 
 /* 60% opacity */
 .bg-black\/50 {
-    background-color: rgba(2, 4, 10, 0.72);
+    background-color: rgba(8, 11, 18, 0.78);
 }
 
 /* 50% opacity */
 .bg-white\/5 {
-    background-color: rgba(47, 125, 255, 0.06);
+    background-color: rgba(40, 123, 255, 0.08);
 }
 
 /* 5% opacity */
 .bg-white\/10 {
-    background-color: rgba(47, 125, 255, 0.12);
+    background-color: rgba(40, 123, 255, 0.14);
 }
 
 /* 10% opacity */
 .bg-yellow-600 {
-    background-color: #3b1470;
+    background-color: #152238;
 }
 
 .bg-yellow-700 {
-    background-color: #4c1d95;
+    background-color: #263A59;
 }
 
 /* 20% opacity */
 .bg-blue-600 {
-    background-color: #0b1f4d;
-    box-shadow: inset 0 0 0 1px #2f7dff, 0 0 10px rgba(47, 125, 255, 0.22);
+    background-color: #152238;
 }
 
 .bg-red-600 {
-    background-color: #4c1d95;
-    box-shadow: inset 0 0 0 1px #a855f7, 0 0 10px rgba(168, 85, 247, 0.2);
+    background-color: #101827;
 }
 
 .bg-red-700 {
-    background-color: #6d28d9;
+    background-color: #263A59;
 }
 
 .bg-gray-50 {
-    background-color: #0a1730;
+    background-color: #101827;
 }
 
 /* Used in tabs, though often overridden */
@@ -208,40 +205,40 @@ html {
 
 /* Text Colors */
 .text-white {
-    color: #f8fafc;
+    color: #FFFFFF;
 }
 
 .text-white\/70 {
-    color: rgba(226, 232, 240, 0.72);
+    color: rgba(184, 194, 209, 0.72);
 }
 
 /* 70% opacity */
 .text-white\/80 {
-    color: rgba(226, 232, 240, 0.82);
+    color: rgba(184, 194, 209, 0.82);
 }
 
 /* 80% opacity */
 .text-white\/90 {
-    color: rgba(241, 245, 249, 0.92);
+    color: #FFFFFF;
 }
 
 /* 90% opacity */
 .text-yellow-200 {
-    color: #c896ff;
+    color: #B8C2D1;
 }
 
 .text-yellow-200\/80 {
-    color: rgba(200, 150, 255, 0.8);
+    color: rgba(184, 194, 209, 0.8);
 }
 
 /* 80% opacity */
 .text-gray-600 {
-    color: #94a3b8;
+    color: #B8C2D1;
 }
 
 /* For hover states */
 .text-blue-500 {
-    color: #5b9dff;
+    color: #287BFF;
 }
 
 /* For active tabs/focus */
@@ -692,15 +689,15 @@ html {
 }
 
 .border-white\/20 {
-    border-color: rgba(148, 163, 184, 0.22);
+    border-color: rgba(184, 194, 209, 0.25);
 }
 
 .border-blue-500 {
-    border-color: #2f7dff;
+    border-color: #287BFF;
 }
 
 .border-yellow-500\/50 {
-    border-color: rgba(168, 85, 247, 0.5);
+    border-color: rgba(139, 92, 246, 0.55);
 }
 
 .border-transparent {
@@ -708,11 +705,11 @@ html {
 }
 
 .border-gray-200 {
-    border-color: #1c3566;
+    border-color: #263A59;
 }
 
 .border-gray-700 {
-    border-color: #12264a;
+    border-color: #263A59;
 }
 
 
@@ -875,15 +872,15 @@ html {
 
 /* Hover States */
 .hover\:bg-gray-700:hover {
-    background-color: #12264a;
+    background-color: #263A59;
 }
 
 .hover\:text-white:hover {
-    color: #ffffff;
+    color: #FFFFFF;
 }
 
 .hover\:bg-white\/10:hover {
-    background-color: rgba(47, 125, 255, 0.15);
+    background-color: rgba(40, 123, 255, 0.2);
 }
 
 .hover\:scale-105:hover {
@@ -895,21 +892,20 @@ html {
 }
 
 .hover\:bg-blue-700:hover {
-    background-color: #12306b;
-    box-shadow: inset 0 0 0 1px #4d94ff, 0 0 14px rgba(47, 125, 255, 0.35);
+    background-color: #101827;
 }
 
 .hover\:text-gray-600:hover {
-    color: #cbd5e1;
+    color: #FFFFFF;
 }
 
 .hover\:border-gray-300:hover {
-    border-color: #2f7dff;
+    border-color: #287BFF;
 }
 
 /* Approximation for gray-300 */
 .hover\:bg-blue-500\/40:hover {
-    background-color: rgba(47, 125, 255, 0.35);
+    background-color: rgba(40, 123, 255, 0.28);
 }
 
 /* 40% opacity */
@@ -917,23 +913,23 @@ html {
 
 /* Focus States */
 .focus-within\:border-blue-500:focus-within {
-    border-color: #2f7dff;
+    border-color: #287BFF;
 }
 
 .focus\:ring-2:focus {
-    box-shadow: 0 0 0 2px #a855f7;
+    box-shadow: 0 0 0 2px #287BFF;
 }
 
 /* Ring effect */
 .focus\:ring-blue-400:focus {
-    box-shadow: 0 0 0 2px #a855f7;
+    box-shadow: 0 0 0 2px #287BFF;
 }
 
 /* Ring color */
 
 /* Accent Color for Radio/Checkbox */
 .accent-blue-500 {
-    accent-color: #2f7dff;
+    accent-color: #287BFF;
 }
 
 /* RTL Adjustments */
@@ -1028,7 +1024,7 @@ html {
 }
 
 .tabs ul {
-    border-color: #12264a;
+    border-color: #263A59;
     /* Default border for the tab list */
     list-style: none;
 }
@@ -1036,7 +1032,7 @@ html {
 .tabs button {
     border-color: transparent;
     /* Default for inactive tabs */
-    color: rgba(226, 232, 240, 0.78);
+    color: #B8C2D1;
     /* Default text color for inactive tabs */
 }
 
@@ -1045,14 +1041,14 @@ html {
 }
 
 .tabs button[aria-selected="true"] {
-    border-color: #a855f7;
-    color: #c896ff;
-    border-bottom: 1px solid #a855f7;
+    border-color: #287BFF;
+    color: #FFFFFF;
+    border-bottom: 1px solid #287BFF;
 }
 
 .tabs button:not([aria-selected="true"]):hover {
-    color: #cbd5e1;
-    border-color: #2f7dff;
+    color: #FFFFFF;
+    border-color: #287BFF;
     /* Approximation for gray-300 */
 }
 
@@ -1138,7 +1134,7 @@ button {
 }
 
 #header2 button{
-    border: 1px #12264a solid;
+    border: 1px #263A59 solid;
 }
 
 
@@ -1193,10 +1189,6 @@ html, body {
 
 /* Hide clutter elements that break a unified page concept */
 #scrollDown { /* Hides duplicate top-left settings gear */
-    display: none !important;
-}
-
-#dcm-brand {
     display: none !important;
 }
 
@@ -1275,7 +1267,7 @@ html, body {
     margin: 0 20px 0 auto;
     padding: 0;
     cursor: default;
-    border: 1px solid #2f7dff;
+    border: 1px solid #287BFF;
     border-radius: 12px;
     box-sizing: border-box;
     overflow: hidden;

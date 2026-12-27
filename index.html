@@ -17,15 +17,14 @@
     <meta property="og:title" content="WebKitty DCM">
     <meta property="og:description"
         content="WebKitty DCM is a user-friendly, feature-rich PS4 exploit host for 4.50-5.07 & 6.00 - 14.05.">
-    <meta property="og:image" content="http://webkitty.arabpixel.net/includes/assets/icons/webkitty.svg">
-    <meta property="og:url" content="http://webkitty.arabpixel.net">
+    <meta property="og:image" content="includes/assets/icons/webkitty.svg">
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="WebKitty DCM">
     <meta name="twitter:description"
         content="WebKitty DCM is a user-friendly, feature-rich PS4 exploit host for 4.50-5.07 & 6.00 - 14.05.">
-    <meta name="twitter:image" content="http://webkitty.arabpixel.net/includes/assets/icons/webkitty.svg">
+    <meta name="twitter:image" content="includes/assets/icons/webkitty.svg">
     <link rel="icon" href="./includes/assets/icons/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" id="main-stylesheet" href="">
     <link rel="stylesheet" id="color-stylesheet" href="">
@@ -53,7 +52,7 @@
         if (isThisPS4 && goToHttps && !isLocalServer && isCurrentHTTPS) {
             if (confirm("You are currently using HTTPS, which prevents loading payloads through a local bin/elf loader servers, switch to http instead? (recommended)")) {
                 window.abortLoading = true;
-                window.location.href = "http://webkitty.arabpixel.net";
+                window.location.href = "http://" + window.location.host + window.location.pathname + window.location.search;
             } else {
                 localStorage.setItem("dontHTTPS", "1");
             }
@@ -135,7 +134,7 @@
             </div>
             <p id="dcm-brand" class="text-blue-500 text-sm mt-1">WebKitty DCM</p>
             <a class="hidden secondHostBtn bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center"
-                href="http://webkitty.arabpixel.net/" style="text-decoration: none;">
+                href="./" style="text-decoration: none;">
                 <button
                     class="bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center">Load
                     payloads using a PayLoader - External link</button>
@@ -423,7 +422,7 @@
                     </div>
                     <a hidden
                         class="secondHostBtn w-full bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center"
-                        href="http://webkitty.arabpixel.net/" style="text-decoration: none;">
+                        href="./" style="text-decoration: none;">
                         <button
                             class="w-full bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center">Load
                             payloads using a payload loader - External link</button>
@@ -901,6 +900,15 @@
                 loadSettings();
             }
         });
+    </script>
+    <script>
+        // Point the payload-loader buttons at this site's own HTTP address
+        // instead of an external host.
+        (function () {
+            var httpSelf = 'http://' + window.location.host + window.location.pathname;
+            var btns = document.querySelectorAll('.secondHostBtn');
+            for (var i = 0; i < btns.length; i++) btns[i].href = httpSelf;
+        })();
     </script>
 </body>
 

@@ -147,7 +147,7 @@ function CheckFW() {
         }
 
         if (ui.ps4FwStatus) {
-            ui.ps4FwStatus.style.color = 'red';
+            ui.ps4FwStatus.style.color = '#f87171';
             ui.ps4FwStatus.style.textAlign = 'center';
         }
     }

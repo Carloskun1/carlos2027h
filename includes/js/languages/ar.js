@@ -89,4 +89,5 @@ window.lang = {
   "jailbreakSuccess": "تم التعديل بنجاح!",
   "alreadyJailbroken": "تم التعديل مسبقاً ...",
   "reloadAfterJbText": "إعادة تحميل الصفحة بعد عملية التعديل",
+  "httpsForcedNotice": "هذا المضيف ({host}) يفرض HTTPS، لذلك يحظر متصفح PS4 الطلبات إلى خوادم bin/elf المحلية (http://127.0.0.1:9090 و http://127.0.0.1:9021). الحل الحقيقي: قدّم هذا المجلد نفسه عبر HTTP على شبكتك المحلية (مثال: python3 -m http.server 8080) ثم افتح http://<PC-IP>:8080/ على PS4، أو استخدم استضافة/نطاقاً خاصاً يسمح بـ HTTP مع تعطيل فرض HTTPS.",
 }

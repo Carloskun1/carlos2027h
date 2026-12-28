@@ -44,17 +44,96 @@
         else
             document.dir = "ltr";
 
-        // redirect to http request
-        var goToHttps = localStorage.getItem("dontHTTPS") != "1";
+        // HTTPS compatibility: PS4 blocks mixed-content requests from HTTPS pages
+        // to the local bin/elf loader servers (http://127.0.0.1:9090 and :9021).
         var isThisPS4 = navigator.userAgent.indexOf("PlayStation 4") !== -1;
         var isLocalServer = /^(127\.|192\.168\.|10\.|172\.(1[6-9]|2[0-9]|3[0-1])\.)/.test(window.location.hostname);
         var isCurrentHTTPS = window.location.protocol === 'https:';
-        if (isThisPS4 && goToHttps && !isLocalServer && isCurrentHTTPS) {
-            if (confirm("You are currently using HTTPS, which prevents loading payloads through a local bin/elf loader servers, switch to http instead? (recommended)")) {
-                window.abortLoading = true;
-                window.location.href = "http://" + window.location.host + window.location.pathname + window.location.search;
-            } else {
-                localStorage.setItem("dontHTTPS", "1");
+        var dcmHost = window.location.hostname.toLowerCase();
+        var dcmAttemptParam = 'dcm_https_attempt=1';
+
+        function dcmSessionGet(key) {
+            try { return window.sessionStorage.getItem(key); } catch (e) { return null; }
+        }
+        function dcmSessionSet(key, value) {
+            try { window.sessionStorage.setItem(key, value); } catch (e) { }
+        }
+        function dcmSessionRemove(key) {
+            try { window.sessionStorage.removeItem(key); } catch (e) { }
+        }
+        function dcmIsForcedHttpsHost(hostname) {
+            return /(^|\.)github\.io$/i.test(hostname) || /(^|\.)gitlab\.io$/i.test(hostname);
+        }
+        function dcmBuildHttpUrl() {
+            var search = window.location.search;
+            var sep = search ? '&' : '?';
+            if (search.indexOf('dcm_https_attempt=') !== -1) sep = '&';
+            return "http://" + window.location.host + window.location.pathname + search + sep + dcmAttemptParam + window.location.hash;
+        }
+        function dcmStripAttemptParam() {
+            var search = window.location.search;
+            var cleaned = search.replace(/([?&])dcm_https_attempt=1(&|$)/, function (m, pre, post) {
+                if (pre === '?' && post === '&') return '?';
+                return post === '&' ? '&' : '';
+            });
+            try {
+                window.history.replaceState(null, '', window.location.pathname + cleaned + window.location.hash);
+            } catch (e) { }
+        }
+        window.dcmHttpSwitchUrl = dcmBuildHttpUrl;
+        window.dcmHttpsIsForced = function () {
+            return dcmIsForcedHttpsHost(dcmHost) || dcmSessionGet('dcmHttpForcedHost') === dcmHost;
+        };
+        window.dcmDisplayHttpsLimitation = function () {
+            window.dcmShowHttpsLimitation = false;
+            var fallback = "This host ({host}) forces HTTPS, so the PS4 browser blocks requests to the local bin/elf loader servers (http://127.0.0.1:9090 and http://127.0.0.1:9021). Real solution: serve this same folder over HTTP on your local network (for example, run \"python3 -m http.server 8080\" on a PC and open http://<PC-IP>:8080/ on the PS4), or use a host/custom domain that allows HTTP with HTTPS enforcement disabled.";
+            var message = (window.lang && window.lang.httpsForcedNotice) ? window.lang.httpsForcedNotice : fallback;
+            alert(message.replace("{host}", dcmHost));
+        };
+        window.dcmHandleSecondHostClick = function (event) {
+            if (!isCurrentHTTPS) return true;
+            if (window.dcmHttpsIsForced()) {
+                if (event) event.preventDefault();
+                dcmSessionSet('dcmHttpsNoticeShown', '1');
+                window.dcmDisplayHttpsLimitation();
+                return false;
+            }
+            dcmSessionSet('dcmHttpSwitchPending', String(Date.now()));
+            if (event && event.currentTarget) {
+                event.currentTarget.href = dcmBuildHttpUrl();
+            }
+            return true;
+        };
+
+        var dcmReturnedFromHttp = /[?&]dcm_https_attempt=1(&|$)/.test(window.location.search);
+        if (dcmReturnedFromHttp) {
+            dcmStripAttemptParam();
+        }
+
+        if (isThisPS4 && isCurrentHTTPS && !isLocalServer) {
+            var dcmPendingSince = dcmSessionGet('dcmHttpSwitchPending');
+            var dcmBouncedBack = dcmReturnedFromHttp || (dcmPendingSince && Date.now() - Number(dcmPendingSince) < 15000);
+            if (dcmPendingSince) {
+                dcmSessionRemove('dcmHttpSwitchPending');
+            }
+            if (dcmBouncedBack) {
+                dcmSessionSet('dcmHttpForcedHost', dcmHost);
+                dcmSessionSet('dcmHttpsNoticeShown', '1');
+                window.dcmShowHttpsLimitation = true;
+            } else if (dcmSessionGet('dcmHttpsNoticeShown') !== '1') {
+                if (confirm("You are currently using HTTPS, which prevents loading payloads through a local bin/elf loader servers, switch to http instead? (recommended)")) {
+                    if (window.dcmHttpsIsForced()) {
+                        dcmSessionSet('dcmHttpForcedHost', dcmHost);
+                        dcmSessionSet('dcmHttpsNoticeShown', '1');
+                        window.dcmShowHttpsLimitation = true;
+                    } else {
+                        dcmSessionSet('dcmHttpSwitchPending', String(Date.now()));
+                        window.abortLoading = true;
+                        window.location.href = dcmBuildHttpUrl();
+                    }
+                } else {
+                    dcmSessionSet('dcmHttpsNoticeShown', '1');
+                }
             }
         }
     </script>
@@ -64,6 +143,7 @@
     <main class="mainContainer">
         <section id="initial-screen" class="relative flex flex-col items-center justify-center min-h-screen p-6 transition-opacity duration-700
             opacity-100">
+            <span style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">DCM HOST</span>
             <!-- Header Buttons -->
             <header class="absolute top-6 left-6 flex space-x-3 rtl:space-x-reverse z-10">
                 <div>
@@ -895,8 +975,20 @@
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             if (window.abortLoading) return;
+            var showPendingHttpsNotice = function () {
+                if (window.dcmShowHttpsLimitation && typeof window.dcmDisplayHttpsLimitation === 'function') {
+                    window.dcmDisplayHttpsLimitation();
+                }
+            };
             if (typeof loadSettings === 'function') {
-                loadSettings();
+                var settings = loadSettings();
+                if (settings && typeof settings.then === 'function') {
+                    settings.then(showPendingHttpsNotice);
+                } else {
+                    showPendingHttpsNotice();
+                }
+            } else {
+                showPendingHttpsNotice();
             }
         });
     </script>
@@ -904,9 +996,20 @@
         // Point the payload-loader buttons at this site's own HTTP address
         // instead of an external host.
         (function () {
-            var httpSelf = 'http://' + window.location.host + window.location.pathname;
+            var httpSelf = typeof window.dcmHttpSwitchUrl === 'function'
+                ? window.dcmHttpSwitchUrl()
+                : 'http://' + window.location.host + window.location.pathname + window.location.search;
             var btns = document.querySelectorAll('.secondHostBtn');
-            for (var i = 0; i < btns.length; i++) btns[i].href = httpSelf;
+            var forced = window.location.protocol === 'https:' &&
+                typeof window.dcmHttpsIsForced === 'function' && window.dcmHttpsIsForced();
+            for (var i = 0; i < btns.length; i++) {
+                btns[i].href = forced ? '#' : httpSelf;
+                btns[i].addEventListener('click', function (event) {
+                    if (typeof window.dcmHandleSecondHostClick === 'function') {
+                        if (!window.dcmHandleSecondHostClick(event)) return;
+                    }
+                });
+            }
         })();
     </script>
 </body>

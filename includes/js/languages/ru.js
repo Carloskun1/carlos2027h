@@ -85,5 +85,9 @@ window.lang = {
     "catppuccino": "Коттопучино",
     "jailbreakSuccess": "Взлом успешен!",
     "alreadyJailbroken": "Уже взломан ...",
-    "reloadAfterJbText": "Перезагрузить после успешного взлома"
+    "reloadAfterJbText": "Перезагрузить после успешного взлома",
+    "payloadsCustomHeader": "Пользовательские",
+    "customPayloadUpload": "Загрузить пользовательский файл payload",
+    "hostedOn": "Размещено на GitHub",
+    "httpsForcedNotice": "Этот хост ({host}) принудительно использует HTTPS, поэтому браузер PS4 блокирует запросы к локальным серверам bin/elf (http://127.0.0.1:9090 и http://127.0.0.1:9021). Реальное решение: раздайте эту же папку по HTTP в локальной сети (например: python3 -m http.server 8080) и откройте http://<PC-IP>:8080/ на PS4, либо используйте хост/свой домен, разрешающий HTTP с отключённым принудительным HTTPS."
 }

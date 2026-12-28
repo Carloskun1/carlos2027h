@@ -88,4 +88,12 @@ window.lang = {
     "jailbreakSuccess": "جیلبریک با موفقیت انجام شد!",
     "alreadyJailbroken": "قبلاً جیلبریک شده است ...",
     "reloadAfterJbText": "بارگذاری مجدد پس از جیلبریک موفق",
+    "payloadsCustomHeader": "سفارشی",
+    "customPayloadUpload": "بارگذاری فایل پیلود سفارشی",
+    "hostedOn": "میزبانی شده در GitHub",
+    "layouts": "چیدمان",
+    "compactTheme": "فشرده",
+    "themeWord": "تم",
+    "creditsHeader": "اعتبارها",
+    "httpsForcedNotice": "این میزبان ({host}) از HTTPS استفاده اجباری می‌کند، بنابراین مرورگر PS4 درخواست‌ها به سرورهای محلی bin/elf (http://127.0.0.1:9090 و http://127.0.0.1:9021) را مسدود می‌کند. راه‌حل واقعی: همین پوشه را در شبکه محلی خود با HTTP ارائه دهید (مثلاً: python3 -m http.server 8080) و در PS4 آدرس http://<PC-IP>:8080/ را باز کنید، یا از میزبان/دامنه شخصی استفاده کنید که HTTP را با غیرفعال بودن اجبار HTTPS مجاز می‌کند.",
 }

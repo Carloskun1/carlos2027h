@@ -81,5 +81,14 @@ window.lang = {
     "catppuccino": "Catppuccino",
     "jailbreakSuccess": "¡Jailbreak exitoso!",
     "alreadyJailbroken": "Ya se ha hecho jailbreak ...",
-    "reloadAfterJbText": "Recargar después de un jailbreak exitoso"
+    "reloadAfterJbText": "Recargar después de un jailbreak exitoso",
+    "payloadsCustomHeader": "Personalizado",
+    "customPayloadUpload": "Subir un archivo de payload personalizado",
+    "hostedOn": "Alojado en GitHub",
+    "bareboneJB": "Experiencia de jailbreak básica",
+    "layouts": "Diseño",
+    "compactTheme": "Compacto",
+    "themeWord": "Tema",
+    "creditsHeader": "Créditos",
+    "httpsForcedNotice": "Este alojamiento ({host}) fuerza HTTPS, por lo que el navegador de la PS4 bloquea las peticiones a los servidores locales bin/elf (http://127.0.0.1:9090 y http://127.0.0.1:9021). Solución real: sirve esta misma carpeta por HTTP en tu red local (por ejemplo: python3 -m http.server 8080) y abre http://<IP-DEL-PC>:8080/ en la PS4, o usa un alojamiento/dominio propio que permita HTTP con el forzado de HTTPS desactivado."
 }

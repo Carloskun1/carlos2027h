@@ -89,4 +89,5 @@ window.lang = {
     "jailbreakSuccess": "Jailbreak uğurla tamamlandı!",
     "alreadyJailbroken": "Jailbreak artıq aktivdir...",
     "reloadAfterJbText": "Jailbreak uğurla tamamlandıqdan sonra səhifəni yenilə",
+    "httpsForcedNotice": "Bu host ({host}) HTTPS-i məcburi edir, buna görə PS4 brauzeri yerli bin/elf yükləmə serverlərinə (http://127.0.0.1:9090 və http://127.0.0.1:9021) sorğuları bloklayır. Real həll: bu qovluğu yerli şəbəkənizdə HTTP ilə təqdim edin (məsələn: python3 -m http.server 8080) və PS4-də http://<PC-IP>:8080/ ünvanını açın, və ya HTTPS məcburiyyəti söndürülmüş HTTP-yə icazə verən host/öz domeninizdən istifadə edin.",
 }

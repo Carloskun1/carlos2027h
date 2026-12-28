@@ -91,4 +91,5 @@ window.lang = {
     "jailbreakSuccess": "Jailbreak realizado com sucesso!",
     "alreadyJailbroken": "Jailbreak já realizado...",
     "reloadAfterJbText": "Recarregar a página após um jailbreak bem-sucedido",
+    "httpsForcedNotice": "Este host ({host}) força HTTPS, então o navegador do PS4 bloqueia requisições aos servidores locais bin/elf (http://127.0.0.1:9090 e http://127.0.0.1:9021). Solução real: sirva esta mesma pasta via HTTP na sua rede local (por exemplo: python3 -m http.server 8080) e abra http://<PC-IP>:8080/ no PS4, ou use um host/domínio próprio que permita HTTP com a exigência de HTTPS desativada.",
 }

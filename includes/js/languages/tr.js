@@ -81,5 +81,14 @@ window.lang = {
     "catppuccino": "Catppuccino",
     "jailbreakSuccess": "Jailbreak başarılı!",
     "alreadyJailbroken": "Zaten Jailbreak yapılmış ...",
-    "reloadAfterJbText": "Başarılı bir jailbreakten sonra sayfayı yeniden yükle"
+    "reloadAfterJbText": "Başarılı bir jailbreakten sonra sayfayı yeniden yükle",
+    "payloadsCustomHeader": "Özel",
+    "customPayloadUpload": "Özel payload dosyası yükle",
+    "hostedOn": "GitHub üzerinde barındırılıyor",
+    "bareboneJB": "Temel Jailbreak Deneyimi",
+    "layouts": "Düzen",
+    "compactTheme": "Kompakt",
+    "themeWord": "Tema",
+    "creditsHeader": "Katkıda Bulunanlar",
+    "httpsForcedNotice": "Bu sunucu ({host}) HTTPS'i zorunlu kılıyor, bu yüzden PS4 tarayıcısı yerel bin/elf yükleyici sunucularına (http://127.0.0.1:9090 ve http://127.0.0.1:9021) yapılan istekleri engelliyor. Gerçek çözüm: aynı klasörü yerel ağınızda HTTP ile sunun (örnek: python3 -m http.server 8080) ve PS4'te http://<PC-IP>:8080/ adresini açın ya da HTTPS zorlaması kapalıyken HTTP'ye izin veren bir sunucu/kendi alan adınızı kullanın."
 }

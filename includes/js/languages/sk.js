@@ -89,4 +89,5 @@ window.lang = {
     "jailbreakSuccess": "Jailbreak úspešný!",
     "alreadyJailbroken": "Už jailbreaknuté ...",
     "reloadAfterJbText": "Reštart po úspešnom jailbreaku",
+    "httpsForcedNotice": "Tento host ({host}) vynucuje HTTPS, preto prehliadač PS4 blokuje požiadavky na lokálne bin/elf servery (http://127.0.0.1:9090 a http://127.0.0.1:9021). Skutočné riešenie: naservírujte tento istý priečinok cez HTTP v lokálnej sieti (napríklad: python3 -m http.server 8080) a otvorte http://<PC-IP>:8080/ na PS4, alebo použite host/vlastnú doménu, ktorá povoľuje HTTP s vypnutým vynucovaním HTTPS.",
 }

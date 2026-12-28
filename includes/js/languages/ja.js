@@ -89,4 +89,5 @@ window.lang = {
     "jailbreakSuccess": "ジェイルブレイクに成功しました！",
     "alreadyJailbroken": "すでにジェイルブレイク済みです...",
     "reloadAfterJbText": "ジェイルブレイク成功後にページを再読み込み",
+    "httpsForcedNotice": "このホスト ({host}) は HTTPS を強制しているため、PS4 ブラウザーがローカルの bin/elf ローダーサーバー (http://127.0.0.1:9090 と http://127.0.0.1:9021) へのリクエストをブロックします。実際の解決策: 同じフォルダーをローカルネットワーク上で HTTP 配信し（例: python3 -m http.server 8080）、PS4 で http://<PC-IP>:8080/ を開くか、HTTPS 強制を無効にして HTTP を許可するホスト/独自ドメインを使用してください。",
 }

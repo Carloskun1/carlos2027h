@@ -89,4 +89,5 @@ window.lang = {
     "jailbreakSuccess": "Jailbreak thành công!",
     "alreadyJailbroken": "Đã Jailbreak trước đó...",
     "reloadAfterJbText": "Tải lại trang sau khi jailbreak thành công",
+    "httpsForcedNotice": "Máy chủ này ({host}) buộc dùng HTTPS, nên trình duyệt PS4 chặn các yêu cầu tới máy chủ bin/elf cục bộ (http://127.0.0.1:9090 và http://127.0.0.1:9021). Giải pháp thực tế: chia sẻ cùng thư mục này qua HTTP trong mạng cục bộ (ví dụ: python3 -m http.server 8080) và mở http://<PC-IP>:8080/ trên PS4, hoặc dùng máy chủ/tên miền riêng cho phép HTTP với việc buộc HTTPS đã tắt.",
 }

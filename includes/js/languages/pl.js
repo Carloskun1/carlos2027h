@@ -89,4 +89,5 @@ window.lang = {
     "jailbreakSuccess": "Jailbreak zakończony pomyślnie!",
     "alreadyJailbroken": "Jailbreak już wykonany...",
     "reloadAfterJbText": "Odśwież po udanym jailbreaku",
+    "httpsForcedNotice": "Ten host ({host}) wymusza HTTPS, więc przeglądarka PS4 blokuje żądania do lokalnych serwerów bin/elf (http://127.0.0.1:9090 i http://127.0.0.1:9021). Prawdziwe rozwiązanie: udostępnij ten sam folder przez HTTP w sieci lokalnej (na przykład: python3 -m http.server 8080) i otwórz http://<PC-IP>:8080/ na PS4 albo użyj hosta/własnej domeny, która pozwala na HTTP przy wyłączonym wymuszaniu HTTPS.",
 }

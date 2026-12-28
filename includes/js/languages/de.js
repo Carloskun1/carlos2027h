@@ -88,5 +88,6 @@ window.lang = {
     "catppuccino": "Catppuccino",
     "jailbreakSuccess": "Jailbreak erfolgreich!",
     "alreadyJailbroken": "Bereits gejailbreakt ...",
-    "reloadAfterJbText": "Nach erfolgreichem Jailbreak neu laden"
+    "reloadAfterJbText": "Nach erfolgreichem Jailbreak neu laden",
+    "httpsForcedNotice": "Dieser Host ({host}) erzwingt HTTPS, daher blockiert der PS4-Browser Anfragen an die lokalen bin/elf-Lader (http://127.0.0.1:9090 und http://127.0.0.1:9021). Echte Lösung: Stelle denselben Ordner per HTTP in deinem lokalen Netzwerk bereit (zum Beispiel: python3 -m http.server 8080) und öffne http://<PC-IP>:8080/ auf der PS4, oder nutze einen Host/eine eigene Domain, der/die HTTP mit deaktivierter HTTPS-Erzwingung erlaubt."
 };

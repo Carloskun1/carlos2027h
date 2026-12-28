@@ -20,9 +20,9 @@ body {
 }
 
 select option{
-    background-color: #101827;
+    background-color: #0D102F;
     /* color: white; */
-    /* border: #4678e4; */
+    /* border: #A020F0; */
 }
 
 
@@ -46,9 +46,9 @@ input[type="radio"] {
     -webkit-appearance: none;
     width: 18px;
     height: 18px;
-    border: 2px solid #B8C2D1;
+    border: 2px solid #DCE8FF;
     border-radius: 50%;
-    background: #101827;
+    background: #0D102F;
     cursor: pointer;
 }
 
@@ -928,7 +928,7 @@ button {
     margin: 0 20px 0 auto;
     padding: 0;
     cursor: default;
-    border: 1px solid #287BFF;
+    border: 1px solid #087BFF;
     border-radius: 12px;
     box-sizing: border-box;
     overflow: hidden;

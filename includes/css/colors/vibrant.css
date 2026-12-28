@@ -1,24 +1,25 @@
 body{
-    background: -webkit-linear-gradient(242deg, #080B12 0%, #101827 100%);
-    background: linear-gradient(208deg, #080B12 0%, #101827 100%);
+    background: -webkit-linear-gradient(242deg, #080B20 0%, #1A0B3D 100%);
+    background: linear-gradient(208deg, #080B20 0%, #1A0B3D 100%);
 }
 
 #initial-screen.compact{
-    background-color: #101827 !important;
+    background-color: #0D102F !important;
 }
 
 #ps-logo {
-    fill: #8B5CF6 !important;
+    fill: #A020F0 !important;
 }
 
 input[type="radio"]:checked {
     border: none;
-    background: #8B5CF6;
+    background: linear-gradient(135deg, #00A8FF, #A020F0);
 }
 
 .fwSelected {
     border-radius: 5px;
-    background-color: #263A59;
+    background: #A020F0;
+    box-shadow: inset 0 0 0 2px #00A8FF;
     color: #FFFFFF;
 }
 
@@ -28,39 +29,39 @@ input[type="radio"]:checked {
 
 /* Thumb of the scrollbar */
 ::-webkit-scrollbar-thumb {
-    background: #8B5CF6;
+    background: #A020F0;
     border-radius: 10px;
 }
 
 /* Payloads categories colors */
 .category-tools {
-    background-color: rgba(40, 123, 255, 0.2);
-    /* 20% electric blue */
+    background-color: rgba(8, 123, 255, 0.22);
+    /* 22% Raykou blue */
     color: #FFFFFF;
     /* white */
     border: none !important;
 }
 
 .category-advanced {
-    background-color: rgba(139, 92, 246, 0.2);
-    /* 20% neon violet */
-    color: #B8C2D1;
-    /* light gray */
+    background-color: rgba(160, 32, 240, 0.22);
+    /* 22% neon purple */
+    color: #DCE8FF;
+    /* light blue-gray */
 }
 
 .category-linux {
-    background-color: rgba(139, 92, 246, 0.12);
-    /* 12% neon violet */
-    color: #B8C2D1;
-    /* light gray */
+    background-color: rgba(160, 32, 240, 0.12);
+    /* 12% neon purple */
+    color: #DCE8FF;
+    /* light blue-gray */
     border: none !important;
 }
 
 .category-homebrew {
-    background-color: rgba(40, 123, 255, 0.12);
-    /* 12% electric blue */
-    color: #B8C2D1;
-    /* light gray */
+    background-color: rgba(8, 123, 255, 0.12);
+    /* 12% Raykou blue */
+    color: #DCE8FF;
+    /* light blue-gray */
     border: none !important;
 }
 
@@ -70,52 +71,54 @@ input[type="radio"]:checked {
 }
 
 .bg-gray-800 {
-    background-color: #152238;
+    background-color: #11153E;
 }
 
 .bg-gray-700 {
-    background-color: #101827;
+    background-color: #0D102F;
 }
 
 .bg-gray-700\/60 {
-    background-color: rgba(16, 24, 39, 0.78);
+    background-color: rgba(13, 16, 47, 0.82);
 }
 
 /* 60% opacity */
 .bg-black\/50 {
-    background-color: rgba(8, 11, 18, 0.78);
+    background-color: rgba(8, 11, 32, 0.82);
 }
 
 /* 50% opacity */
 .bg-white\/5 {
-    background-color: rgba(139, 92, 246, 0.08);
+    background-color: rgba(160, 32, 240, 0.10);
 }
 
 /* 5% opacity */
 .bg-white\/10 {
-    background-color: rgba(139, 92, 246, 0.14);
+    background-color: rgba(160, 32, 240, 0.18);
 }
 
 /* 10% opacity */
 .bg-yellow-600 {
-    background-color: #152238;
+    background-color: #A020F0;
 }
 
 /* 20% opacity */
 .bg-blue-600 {
-    background-color: #152238;
+    background-color: #0047FF;
+    box-shadow: inset 0 0 0 1px #A020F0;
+    color: #FFFFFF;
 }
 
 .bg-red-600 {
-    background-color: #101827;
+    background-color: #A020F0;
 }
 
 .bg-red-700 {
-    background-color: #263A59;
+    background-color: #C000FF;
 }
 
 .bg-gray-50 {
-    background-color: #101827;
+    background-color: #0D102F;
 }
 
 /* Text Colors */
@@ -124,12 +127,12 @@ input[type="radio"]:checked {
 }
 
 .text-white\/70 {
-    color: #B8C2D1;
+    color: #DCE8FF;
 }
 
 /* 70% opacity */
 .text-white\/80 {
-    color: #B8C2D1;
+    color: #DCE8FF;
 }
 
 /* 80% opacity */
@@ -139,21 +142,21 @@ input[type="radio"]:checked {
 
 /* 90% opacity */
 .text-yellow-200 {
-    color: #B8C2D1;
+    color: #00A8FF;
 }
 
 .text-yellow-200\/80 {
-    color: #B8C2D1;
+    color: rgba(0, 168, 255, 0.8);
 }
 
 /* 80% opacity */
 .text-gray-600 {
-    color: #B8C2D1;
+    color: #DCE8FF;
 }
 
 /* For hover states */
 .text-blue-500 {
-    color: #8B5CF6;
+    color: #A020F0;
 }
 
 /* Borders */
@@ -175,15 +178,15 @@ input[type="radio"]:checked {
 }
 
 .border-white\/20 {
-    border-color: rgba(184, 194, 209, 0.25);
+    border-color: rgba(220, 232, 255, 0.28);
 }
 
 .border-blue-500 {
-    border-color: #8B5CF6;
+    border-color: #A020F0;
 }
 
 .border-yellow-500\/50 {
-    border-color: rgba(139, 92, 246, 0.55);
+    border-color: rgba(160, 32, 240, 0.65);
 }
 
 .border-transparent {
@@ -191,16 +194,16 @@ input[type="radio"]:checked {
 }
 
 .border-gray-200 {
-    border-color: #263A59;
+    border-color: #A020F0;
 }
 
 .border-gray-700 {
-    border-color: #263A59;
+    border-color: #087BFF;
 }
 
 /* Hover States */
 .hover\:bg-gray-700:hover {
-    background-color: #263A59;
+    background-color: #A020F0;
 }
 
 .hover\:text-white:hover {
@@ -208,11 +211,11 @@ input[type="radio"]:checked {
 }
 
 .hover\:bg-white\/10:hover {
-    background-color: rgba(139, 92, 246, 0.2);
+    background-color: rgba(160, 32, 240, 0.28);
 }
 
 .hover\:bg-blue-700:hover {
-    background-color: #263A59;
+    background-color: #A020F0;
 }
 
 .hover\:text-gray-600:hover {
@@ -220,48 +223,48 @@ input[type="radio"]:checked {
 }
 
 .hover\:border-gray-300:hover {
-    border-color: #8B5CF6;
+    border-color: #C000FF;
 }
 
 /* Focus States */
 .focus-within\:border-blue-500:focus-within {
-    border-color: #287BFF;
+    border-color: #A020F0;
 }
 
 .focus\:ring-2:focus {
-    box-shadow: 0 0 0 2px #287BFF;
+    box-shadow: 0 0 0 2px #A020F0;
 }
 
 /* Ring effect */
 .focus\:ring-blue-400:focus {
-    box-shadow: 0 0 0 2px #287BFF;
+    box-shadow: 0 0 0 2px #A020F0;
 }
 
 /* Accent Color for Radio/Checkbox */
 .accent-blue-500 {
-    accent-color: #8B5CF6;
+    accent-color: #A020F0;
 }
 
 .tabs ul{
-    border-color: #263A59;
+    border-color: #A020F0;
 }
 
 .tabs button {
     border-color: transparent;
     /* Default for inactive tabs */
-    color: #B8C2D1;
+    color: #DCE8FF;
     /* Default text color for inactive tabs */
 }
 
 .tabs button[aria-selected="true"] {
-    border-color: #8B5CF6;
+    border-color: #A020F0;
     color: #FFFFFF;
-    border-bottom: 1px solid #8B5CF6;
+    border-bottom: 1px solid #00A8FF;
 }
 
 .tabs button:not([aria-selected="true"]):hover {
     color: #FFFFFF;
-    border-color: #8B5CF6;
+    border-color: #087BFF;
     /* Approximation for gray-300 */
 }
 
@@ -271,5 +274,5 @@ button {
 }
 
 #default-tab-content p[style*="color: orange"] {
-    color: #B8C2D1 !important;
+    color: #DCE8FF !important;
 }

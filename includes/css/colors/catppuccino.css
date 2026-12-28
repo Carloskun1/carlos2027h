@@ -2,19 +2,19 @@
 
 /* Cat Paw Pattern */
 body, .bg-gray-900 {
-    background-color: #080B12 !important;
+    background-color: #080B20 !important;
     background-image: url('../../assets/icons/cat-paw.svg') !important;
-    color: #B8C2D1 !important;
+    color: #DCE8FF !important;
 }
 
 #initial-screen.compact{
-    background-color: #101827 !important;
-    border: 1px solid #263A59 !important
+    background-color: #0D102F !important;
+    border: 1px solid #087BFF !important
 }
 
 select option{
-    background-color: #101827;
-    border: 1px solid #263A59;
+    background-color: #0D102F;
+    border: 1px solid #A020F0;
     color: #FFFFFF;
 }
 
@@ -27,9 +27,9 @@ select option{
 #theme-popup,
 #choose-fanThreshold,
 #default-tab-content {
-    background-color: #152238 !important;
+    background-color: #11153E !important;
     border-radius: 12px !important;
-    border: 1px solid #263A59 !important;
+    border: 1px solid #A020F0 !important;
 }
 #tools-tab:hover,
 #homebrew-tab:hover,
@@ -45,7 +45,7 @@ select option{
 }
 
 #scrollDown svg{
-    color: #8B5CF6 !important;
+    color: #A020F0 !important;
 }
 
 #choosejb-initial::before {
@@ -88,9 +88,9 @@ html[dir="rtl"] #settings-popup::before {
 
 /* Debug Console Container with Sleeping Cat Background */
 #DebugConsole {
-    background-color: #080B12 !important;
-    border: 1px solid #263A59 !important;
-    color: #B8C2D1 !important;
+    background-color: #080B20 !important;
+    border: 1px solid #087BFF !important;
+    color: #DCE8FF !important;
     position: relative !important;
     background-image: url('../../assets/icons/cat-face.svg') !important;
     background-repeat: no-repeat !important;
@@ -102,19 +102,19 @@ html[dir="rtl"] #settings-popup::before {
 .bg-gray-700\/60,
 input[type="text"],
 input[type="file"] {
-    background-color: #101827 !important;
-    border: 1px solid #263A59 !important;
+    background-color: #0D102F !important;
+    border: 1px solid #087BFF !important;
     color: #FFFFFF !important;
 }
 
 #PS4FW {
-    color: #287BFF !important;
+    color: #00A8FF !important;
 }
 
 #ps-logo-container {
-    background-color: #152238 !important;
-    border: 3px solid #287BFF !important;
-    box-shadow: 0 4px 15px rgba(8, 11, 18, 0.4);
+    background-color: #11153E !important;
+    border: 3px solid #087BFF !important;
+    box-shadow: 0 4px 15px rgba(8, 11, 32, 0.5);
     position: relative !important;
 }
 
@@ -128,7 +128,7 @@ input[type="file"] {
     height: 0 !important;
     border-left: 18px solid transparent !important;
     border-right: 18px solid transparent !important;
-    border-bottom: 24px solid #8B5CF6 !important;
+    border-bottom: 24px solid #A020F0 !important;
 }
 
 #ps-logo-container::before {
@@ -144,14 +144,14 @@ input[type="file"] {
 }
 
 #ps-logo {
-    fill: #287BFF !important;
+    fill: #087BFF !important;
 }
 
 /* Buttons with Paw Watermark Background */
 .bg-blue-600,
 .hover\:bg-blue-700,
 #exploitRun {
-    background-color: #152238 !important;
+    background-color: #0047FF !important;
     background-image: url('../../assets/icons/cat-paw-btns.svg') !important;
     background-repeat: no-repeat !important;
     background-position: right 8px center !important;
@@ -168,16 +168,21 @@ header button:hover,
 #successRate:hover,
 .bg-blue-600:hover,
 .hover\:bg-blue-700:hover {
-    background-color: #263A59 !important;
+    background-color: #A020F0 !important;
+}
+
+.fwSelected {
+    background: #A020F0 !important;
+    box-shadow: inset 0 0 0 2px #00A8FF !important;
 }
 
 #choosejb-initial label:hover {
-    border: 1px solid #287BFF !important;
+    border: 1px solid #00A8FF !important;
 }
 
 .bg-red-600,
 .bg-red-700 {
-    background-color: #101827 !important;
+    background-color: #A020F0 !important;
     color: #FFFFFF !important;
 }
 
@@ -189,66 +194,66 @@ header button:hover,
 
 .text-white\/80,
 .text-white\/70 {
-    color: #B8C2D1 !important;
+    color: #DCE8FF !important;
 }
 
 .text-blue-500 {
-    color: #287BFF !important;
+    color: #00A8FF !important;
 }
 
 .category-tools {
-    background-color: rgba(40, 123, 255, 0.18) !important;
+    background-color: rgba(8, 123, 255, 0.20) !important;
     color: #FFFFFF !important;
-    border-left: 4px solid #287BFF !important;
+    border-left: 4px solid #087BFF !important;
 }
 
 .category-advanced {
-    background-color: rgba(139, 92, 246, 0.2) !important;
-    color: #B8C2D1 !important;
-    border-left: 4px solid #8B5CF6 !important;
+    background-color: rgba(160, 32, 240, 0.22) !important;
+    color: #DCE8FF !important;
+    border-left: 4px solid #A020F0 !important;
 }
 
 .category-linux {
-    background-color: rgba(139, 92, 246, 0.12) !important;
-    color: #B8C2D1 !important;
-    border-left: 4px solid #8B5CF6 !important;
+    background-color: rgba(160, 32, 240, 0.14) !important;
+    color: #DCE8FF !important;
+    border-left: 4px solid #C000FF !important;
 }
 
 .category-homebrew {
-    background-color: rgba(40, 123, 255, 0.12) !important;
+    background-color: rgba(8, 123, 255, 0.14) !important;
     color: #FFFFFF !important;
-    border-left: 4px solid #287BFF !important;
+    border-left: 4px solid #00A8FF !important;
 }
 
 /* Tabs Styling */
 .tabs button[aria-selected="true"] {
-    border-color: #287BFF !important;
+    border-color: #A020F0 !important;
     color: #FFFFFF !important;
-    border-bottom: 2px solid #287BFF !important;
+    border-bottom: 2px solid #00A8FF !important;
 }
 
 .tabs button:not([aria-selected="true"]) {
-    color: #B8C2D1 !important;
+    color: #DCE8FF !important;
 }
 
 /* Radio Buttons & Checkboxes */
 input[type="radio"]:checked,
 input[type="checkbox"]:checked {
-    background-color: #287BFF !important;
-    border-color: #287BFF !important;
-    accent-color: #287BFF;
+    background-color: #00A8FF !important;
+    border-color: #A020F0 !important;
+    accent-color: #00A8FF;
 }
 
 /* Scrollbar */
 ::-webkit-scrollbar-thumb {
-    background: #8B5CF6 !important;
+    background: #A020F0 !important;
     border-radius: 6px !important;
 }
 
 ::-webkit-scrollbar-track {
-    background: #080B12 !important;
+    background: #080B20 !important;
 }
 
 #default-tab-content p[style*="color: orange"] {
-    color: #B8C2D1 !important;
+    color: #DCE8FF !important;
 }
